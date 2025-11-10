@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "junco-sync"
+  site-url: "https://cooper-richason.github.io/junco-sync"
+  description: "Sync Snowflake to DuckDB"
+  repo-branch: main
+  repo-url: "https://github.com/cooper-richason/junco-sync"
